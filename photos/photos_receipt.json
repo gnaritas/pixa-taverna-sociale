@@ -7,72 +7,49 @@
  "fid": "0x880fcd00503de715:0xda82483431893ba4",
  "source": "google-maps-listing",
  "harvested": "2026-12-05T12:49:10-0800",
- "count": 8,
+ "count": 4,
  "photos": [
   {
-   "file": "photo-1.jpg",
-   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfJJ25gjoJfBMsbS1uJJjO18D8rsMzcGbh5G12cvWazCt5D1YmGptQ4FanwDnXUfLj0lGIpODyV3zNdh8YEQeP14_ZXFfxwK5j0BA3BafksT0Hql0Ex_BFBSeYlNYjuI_iDGeozsuV1BtXv=w900-h675-p-k-no",
-   "bytes": 202228,
+   "file": "gph/pixa-taverna-sociale-1.jpg",
+   "bytes": 149586,
    "w": 900,
    "h": 675,
-   "sha256": "33dfc0b6c3a97f84"
-  },
-  {
-   "file": "photo-2.jpg",
-   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeAkCOZF5kaxsB0XBGhQEVY68vWA2JeOW6QYn45_TFAU8w-LfipAbBPCa39HN_-rjX2g385mJlDUEiB60niPw0WKYA5tk0OA8dY1AVc95MUlj-AaE_4dk0oUntJK53MZ-pz3cDSD_ZzxtY=w900-h675-p-k-no",
-   "bytes": 230592,
-   "w": 900,
-   "h": 675,
-   "sha256": "e6a0c9b1174f79d1"
-  },
-  {
-   "file": "photo-3.jpg",
-   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfS1GLoIrGYkazwRvEuXnvPUcKdoZhM2iyKmX656yNA_FbAiNGBsFK3-6Y3u7AkLF_VpDwcaE-Od7UrZg9t1fmgKpeYPFM59nyi0Ps93sQY-3IqWMYWq7fwPEipp3YLneruqxDdJXs2K534=w900-h675-p-k-no",
-   "bytes": 226917,
-   "w": 900,
-   "h": 675,
-   "sha256": "254755e17914cd01"
-  },
-  {
-   "file": "photo-4.jpg",
+   "sha256": "44d5d26ee6bde1dfc144c259f2ecb0810dcf8858918f916b1b3c7ea7fa24e70a",
    "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeKpzxwPVmikTQkRExmhfNT6XIXvr-MZvbbaigIWKJc1pZCaFebw1AtYEVi8k-qJRexSVt4xfSyJzDvJygrrIOsAnOAPphcd776n1DYr-rRZh7PWyltqcFyeGGmDkE8QWFq1ykSg9xtmlQ=w900-h675-p-k-no",
-   "bytes": 274987,
-   "w": 900,
-   "h": 675,
-   "sha256": "fac77fdae90aa5ba"
+   "alt": "Pixa Taverna Sociale bar beneath a ceiling of wisteria, hydrangea and roses with hanging citrus",
+   "src_photo": "photo-4.jpg"
   },
   {
-   "file": "photo-5.jpg",
-   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcgq7mCKAdWjh3yReQsnSsS90CFYKIMw3DbClBAc0EpaE6fcticqS1i2LKwihDoV0Ik5OSvwbYFpbRR2pI7rTihBHl9apoEsyjhLdqHp7G3yJj4ZZj_tt8qJVA2kMQJxRam-oFO3arF-wYE=w900-h675-p-k-no",
-   "bytes": 180880,
+   "file": "gph/pixa-taverna-sociale-2.jpg",
+   "bytes": 144144,
    "w": 900,
    "h": 675,
-   "sha256": "635450fe52ccc880"
+   "sha256": "44cc5922a8103e1b560aba6c1ed34b27fdad02364b5c27f2a1585e892c79914e",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfJJ25gjoJfBMsbS1uJJjO18D8rsMzcGbh5G12cvWazCt5D1YmGptQ4FanwDnXUfLj0lGIpODyV3zNdh8YEQeP14_ZXFfxwK5j0BA3BafksT0Hql0Ex_BFBSeYlNYjuI_iDGeozsuV1BtXv=w900-h675-p-k-no",
+   "alt": "Dining room at Pixa Taverna Sociale: wine-bottle wall and sage-green banquettes",
+   "src_photo": "photo-1.jpg"
   },
   {
-   "file": "photo-6.jpg",
-   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLep_4HhKJUFaTgj63_STPokIe8bk0oSYy3QY06hERHHe27A2ymDMZd5-_js2n2lw9MN16glunmB2soJ058cEr0_nV_LSZPeqgQolrOHmofCWdfvDM7f7pf5l-kttY1kBqNjUVdvTD8rlvo=w900-h675-p-k-no",
-   "bytes": 137014,
+   "file": "gph/pixa-taverna-sociale-3.jpg",
+   "bytes": 130504,
    "w": 900,
    "h": 675,
-   "sha256": "2c9d28ab3d7f3888"
-  },
-  {
-   "file": "photo-7.jpg",
+   "sha256": "b80394ac7ff38c3b2ddb65c94707127e0fbac96122605307e21cf1718ee2ddc3",
    "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLes4vopyr-DSYlKJ3BYkhPUmksU6vzJijJMCO43mCXqsP8T2sIzIrVcdzaQwrwQECuHJKQrix7FEF8R65CzRLtCJhVebsS26HyjnOInxubDYhaFo4XDzZnvEUbnEA5On55UBeH9c5xvq8bq=w900-h675-p-k-no",
-   "bytes": 185536,
-   "w": 900,
-   "h": 675,
-   "sha256": "3f37d809b838af21"
+   "alt": "Pendant lamps over the bar at Pixa Taverna Sociale with a wood rack of Italian wines",
+   "src_photo": "photo-7.jpg"
   },
   {
-   "file": "photo-8.jpg",
-   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdskzVy4mYjT8HzSdb17yDQ_qj-CQmCwULjEjIDesqhyZhGUw1cIs4arUoiiQpE_n3eHAratBcjk5XZ_oSXPQbQ1MsSsX__s04eMZ2Q0a32dmDio__0unA7bUpi2y36LfprxvnliHdSG_5T=w900-h675-p-k-no",
-   "bytes": 134336,
+   "file": "gph/pixa-taverna-sociale-4.jpg",
+   "bytes": 153131,
    "w": 900,
    "h": 675,
-   "sha256": "c9c1a22f6abb6f12"
+   "sha256": "0c57ffbbaf43af6d0613ae6becf7d1a2400add5ed78d463e3e93bbe71ac80680",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdskzVy4mYjT8HzSdb17yDQ_qj-CQmCwULjEjIDesqhyZhGUw1cIs4arUoiiQpE_n3eHAratBcjk5XZ_oSXPQbQ1MsSsX__s04eMZ2Q0a32dmDio__0unA7bUpi2y36LfprxvnliHdSG_5T=w900-h675-p-k-no",
+   "alt": "Pixa Taverna Sociale storefront window on North Milwaukee Avenue with opening posters",
+   "src_photo": "photo-8.jpg"
   }
  ],
- "photos_available_on_listing": 10
+ "photos_available_on_listing": 10,
+ "curated": "vision-audit selection 2026-12-05: excluded photo-3 (AI-suspect chandelier corner), photo-6 (two visible faces), photo-5 (dark corridor), photo-2 (signage-leaning); full harvest log in photos_receipt_harvest.json"
 }
