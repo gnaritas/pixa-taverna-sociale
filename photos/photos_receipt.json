@@ -1,0 +1,78 @@
+{
+ "slug": "pixa-taverna-sociale",
+ "biz": "Pixa Taverna Sociale",
+ "detail_name": "Pixa Taverna Sociale",
+ "matched_name": "Pixa Taverna Sociale",
+ "matched_addr": "2715 N Milwaukee Ave, Chicago, IL 60647",
+ "fid": "0x880fcd00503de715:0xda82483431893ba4",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-05T12:49:10-0800",
+ "count": 8,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfJJ25gjoJfBMsbS1uJJjO18D8rsMzcGbh5G12cvWazCt5D1YmGptQ4FanwDnXUfLj0lGIpODyV3zNdh8YEQeP14_ZXFfxwK5j0BA3BafksT0Hql0Ex_BFBSeYlNYjuI_iDGeozsuV1BtXv=w900-h675-p-k-no",
+   "bytes": 202228,
+   "w": 900,
+   "h": 675,
+   "sha256": "33dfc0b6c3a97f84"
+  },
+  {
+   "file": "photo-2.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeAkCOZF5kaxsB0XBGhQEVY68vWA2JeOW6QYn45_TFAU8w-LfipAbBPCa39HN_-rjX2g385mJlDUEiB60niPw0WKYA5tk0OA8dY1AVc95MUlj-AaE_4dk0oUntJK53MZ-pz3cDSD_ZzxtY=w900-h675-p-k-no",
+   "bytes": 230592,
+   "w": 900,
+   "h": 675,
+   "sha256": "e6a0c9b1174f79d1"
+  },
+  {
+   "file": "photo-3.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfS1GLoIrGYkazwRvEuXnvPUcKdoZhM2iyKmX656yNA_FbAiNGBsFK3-6Y3u7AkLF_VpDwcaE-Od7UrZg9t1fmgKpeYPFM59nyi0Ps93sQY-3IqWMYWq7fwPEipp3YLneruqxDdJXs2K534=w900-h675-p-k-no",
+   "bytes": 226917,
+   "w": 900,
+   "h": 675,
+   "sha256": "254755e17914cd01"
+  },
+  {
+   "file": "photo-4.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeKpzxwPVmikTQkRExmhfNT6XIXvr-MZvbbaigIWKJc1pZCaFebw1AtYEVi8k-qJRexSVt4xfSyJzDvJygrrIOsAnOAPphcd776n1DYr-rRZh7PWyltqcFyeGGmDkE8QWFq1ykSg9xtmlQ=w900-h675-p-k-no",
+   "bytes": 274987,
+   "w": 900,
+   "h": 675,
+   "sha256": "fac77fdae90aa5ba"
+  },
+  {
+   "file": "photo-5.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcgq7mCKAdWjh3yReQsnSsS90CFYKIMw3DbClBAc0EpaE6fcticqS1i2LKwihDoV0Ik5OSvwbYFpbRR2pI7rTihBHl9apoEsyjhLdqHp7G3yJj4ZZj_tt8qJVA2kMQJxRam-oFO3arF-wYE=w900-h675-p-k-no",
+   "bytes": 180880,
+   "w": 900,
+   "h": 675,
+   "sha256": "635450fe52ccc880"
+  },
+  {
+   "file": "photo-6.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLep_4HhKJUFaTgj63_STPokIe8bk0oSYy3QY06hERHHe27A2ymDMZd5-_js2n2lw9MN16glunmB2soJ058cEr0_nV_LSZPeqgQolrOHmofCWdfvDM7f7pf5l-kttY1kBqNjUVdvTD8rlvo=w900-h675-p-k-no",
+   "bytes": 137014,
+   "w": 900,
+   "h": 675,
+   "sha256": "2c9d28ab3d7f3888"
+  },
+  {
+   "file": "photo-7.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLes4vopyr-DSYlKJ3BYkhPUmksU6vzJijJMCO43mCXqsP8T2sIzIrVcdzaQwrwQECuHJKQrix7FEF8R65CzRLtCJhVebsS26HyjnOInxubDYhaFo4XDzZnvEUbnEA5On55UBeH9c5xvq8bq=w900-h675-p-k-no",
+   "bytes": 185536,
+   "w": 900,
+   "h": 675,
+   "sha256": "3f37d809b838af21"
+  },
+  {
+   "file": "photo-8.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdskzVy4mYjT8HzSdb17yDQ_qj-CQmCwULjEjIDesqhyZhGUw1cIs4arUoiiQpE_n3eHAratBcjk5XZ_oSXPQbQ1MsSsX__s04eMZ2Q0a32dmDio__0unA7bUpi2y36LfprxvnliHdSG_5T=w900-h675-p-k-no",
+   "bytes": 134336,
+   "w": 900,
+   "h": 675,
+   "sha256": "c9c1a22f6abb6f12"
+  }
+ ],
+ "photos_available_on_listing": 10
+}

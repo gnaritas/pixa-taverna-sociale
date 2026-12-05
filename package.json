@@ -1,0 +1,12 @@
+{
+  "name": "pixa-taverna-sociale",
+  "version": "1.0.0",
+  "description": "Pixa Taverna Sociale demo site — template v2",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

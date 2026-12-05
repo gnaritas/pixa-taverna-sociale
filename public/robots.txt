@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /
+
+Sitemap: https://pixa-taverna-sociale-demo.up.railway.app/sitemap.xml
